@@ -1,0 +1,64 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url(Loja\ de\ flores\ iluminada\ pelo\ sol.png);
+
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  background-color: #ffffffce;
+  align-items: center;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  max-width: 480px;
+  width: 100%;
+}
+h1 {
+  text-align: center;
+  color: #3b6a3f;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+label {
+  font-weight: 600;
+  color: #2c4d28;
+  margin-bottom: 5px;
+  display: block;
+}
+input, select {
+  padding: 8px 12px;
+  border: 2px solid #a8d5ba;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  width: 100%;
+}
+input:focus, select:focus {
+  border-color: #28552c;
+  outline: none;
+}
+button {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #3b6a3f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+button:hover {
+  background-color: #2c4d28;
+}
